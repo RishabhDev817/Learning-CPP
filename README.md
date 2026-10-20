@@ -1,11 +1,11 @@
 # 🚀 Learning C++: From Fundamentals to Advanced OOP & DSA
 
 [![Language](https://img.shields.io/badge/Language-C%2B%2B17%2F20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Programs](https://img.shields.io/badge/Programs%20Analyzed-68-success?style=for-the-badge)](.)
-[![Topics](https://img.shields.io/badge/Topics-DSA%20%7C%20OOP%20%7C%20Algorithms-orange?style=for-the-badge)](.)
+[![Programs](https://img.shields.io/badge/Programs%20Analyzed-79-success?style=for-the-badge)](.)
+[![Topics](https://img.shields.io/badge/Topics-DSA%20%7C%20OOP%20%7C%20Templates%20%7C%20Exceptions-orange?style=for-the-badge)](.)
 [![Status](https://img.shields.io/badge/Status-Active%20Practice-blue?style=for-the-badge)](.)
 
-Welcome to **Learning-CPP**! This repository is a structured collection of **68 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, and real-world console applications.
+Welcome to **Learning-CPP**! This repository is a structured collection of **79 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, virtual inheritance, exception handling, generic programming with templates, and real-world console applications.
 
 ---
 
@@ -17,12 +17,14 @@ Welcome to **Learning-CPP**! This repository is a structured collection of **68 
   - [2. Loops, Patterns & Mathematical Algorithms](#2-loops-patterns--mathematical-algorithms-9-programs)
   - [3. Functions, References & Pointers](#3-functions-references--pointers-5-programs)
   - [4. Arrays & Searching Algorithms](#4-arrays--searching-algorithms-8-programs)
-  - [5. Object-Oriented Programming (Classes & Encapsulation)](#5-object-oriented-programming-classes--encapsulation-9-programs)
-  - [6. Object Lifecycle (Constructors, Destructor & `this` Pointer)](#6-object-lifecycle-constructors-destructor--this-pointer-4-programs)
-  - [7. Polymorphism, Overloading & Friend Functions](#7-polymorphism-overloading--friend-functions-10-programs)
-  - [8. Inheritance Hierarchies](#8-inheritance-hierarchies-3-programs)
-  - [9. Real-World Applications & Interactive CLI Tools](#9-real-world-applications--interactive-cli-tools-1-program)
-  - [10. Experimental & Practice Stubs](#10-experimental--practice-stubs-4-programs)
+  - [5. Object-Oriented Programming (Classes & Encapsulation)](#5-object-oriented-programming-classes--encapsulation-10-programs)
+  - [6. Object Lifecycle (Constructors, Destructor & this Pointer)](#6-object-lifecycle-constructors-destructor--this-pointer-4-programs)
+  - [7. Polymorphism, Overloading & Friend Functions](#7-polymorphism-overloading--friend-functions-11-programs)
+  - [8. Inheritance Hierarchies & Diamond Problem](#8-inheritance-hierarchies--diamond-problem-5-programs)
+  - [9. Exception Handling & Robust Error Management](#9-exception-handling--robust-error-management-4-programs)
+  - [10. Templates & Generic Programming](#10-templates--generic-programming-3-programs)
+  - [11. Real-World Applications & Interactive CLI Tools](#11-real-world-applications--interactive-cli-tools-1-program)
+  - [12. Experimental & Practice Stubs](#12-experimental--practice-stubs-4-programs)
 - [Key C++ Concepts Mastered](#-key-c-concepts-mastered)
 - [How to Build & Run](#-how-to-build--run)
 
@@ -35,7 +37,10 @@ Every program in this repository addresses a specific concept or algorithmic cha
 - **Mathematical Computation & Recursion**: Factorials, Fibonacci sequences, prime number generators, Armstrong numbers, and palindrome checks.
 - **Memory Mechanics**: Memory addresses, pointer arithmetic, pass-by-value vs. pass-by-reference semantics, and function pointers.
 - **Data Structures**: Array transformations, dynamic bounds, linear search, and binary search $O(\log n)$.
-- **Object-Oriented Architecture**: Data encapsulation, constructor overloading, destructor cleanup, unary & binary operator overloading (`+`, `--`, `++`, `<`), friend functions, and dynamic polymorphism with `virtual` methods.
+- **Object-Oriented Architecture**: Data encapsulation, constructor overloading, destructor cleanup, unary & binary operator overloading (`+`, `--`, `++`, `<`), friend functions, and dynamic polymorphism with `virtual` methods and `override`.
+- **Advanced Inheritance Hierarchies**: Single, multilevel, and multiple inheritance patterns alongside virtual base classes resolving the classic diamond problem ambiguity.
+- **Exception Handling & Defensive Programming**: Robust error management using `try-catch`, standard library exceptions (`<stdexcept>`), and custom user-defined exception classes with error messages.
+- **Generic Programming & Templates**: Type-agnostic class templates (`template <typename T>`) enabling reusable implementations for arithmetic engines and geometric data models across `int`, `float`, and `double`.
 
 ---
 
@@ -114,7 +119,7 @@ Linear data structures, indexed buffer manipulation, pointer arithmetic, and fou
 
 ---
 
-### 5. Object-Oriented Programming (Classes & Encapsulation) (9 programs)
+### 5. Object-Oriented Programming (Classes & Encapsulation) (10 programs)
 
 Programs showcasing entity modeling, state protection (`private`/`public` access specifiers), member functions, and arrays of objects.
 
@@ -129,6 +134,7 @@ Programs showcasing entity modeling, state protection (`private`/`public` access
 | [`marks.cpp`](marks.cpp) | `student` | Multi-field student entity tracking class, roll number, and marks with tabular record printing. |
 | [`employee.cpp`](employee.cpp) | `employee` | Models corporate payroll, automatically computing annual compensation from monthly salary inputs. |
 | [`laptop.cpp`](laptop.cpp) | `Laptop` | Encapsulates computer hardware specifications (`brand`, `model`, `price`) with parameterized initialization. |
+| [`show.cpp`](show.cpp) | `Show` | Demonstrates basic class creation, public member functions, and method invocation on object instances. |
 
 ---
 
@@ -145,7 +151,7 @@ Covers object construction, initialization lists, the `this` pointer for self-re
 
 ---
 
-### 7. Polymorphism, Overloading & Friend Functions (10 programs)
+### 7. Polymorphism, Overloading & Friend Functions (11 programs)
 
 Compile-time (static) polymorphism via function and operator overloading, private data access via `friend` functions, and runtime (dynamic) polymorphism with `virtual` functions.
 
@@ -161,22 +167,50 @@ Compile-time (static) polymorphism via function and operator overloading, privat
 | [`complex1.cpp`](complex1.cpp) | Binary Operator (`+`) | Complex number addition using `const &` parameters and returning a new stack-allocated `Complex` instance. |
 | [`friend_function.cpp`](friend_function.cpp) | Friend Function | Uses a `friend void show(student obj)` function to access private members (`name`, `roll`, `marks`) from outside class scope. |
 | [`runtime_polymorphism.cpp`](runtime_polymorphism.cpp) | Virtual Functions | Demonstrates runtime dynamic dispatch: calls derived class overrides via base class pointer (`base *b = &derivedObj`). |
+| [`VirtualFuns.cpp`](VirtualFuns.cpp) | Dynamic Polymorphism & `override` | Polymorphic dispatch using an `Animal*` pointer executing overridden `sound()` methods in derived `Dog` and `Cat` classes. |
 
 ---
 
-### 8. Inheritance Hierarchies (3 programs)
+### 8. Inheritance Hierarchies & Diamond Problem (5 programs)
 
-Code reuse, access propagation, and hierarchical domain modeling across base and derived classes.
+Code reuse, access propagation, hierarchical domain modeling across base and derived classes, and diamond problem resolution using virtual inheritance.
 
 | File | Paradigm | Inheritance Diagram | Description |
 | :--- | :--- | :--- | :--- |
 | [`single.cpp`](single.cpp) | Single Inheritance | `Person` $\rightarrow$ `Student` | Derived `Student` inherits member properties and behaviors from base `Person`. |
 | [`multilevel.cpp`](multilevel.cpp) | Multilevel Inheritance | `grandfather` $\rightarrow$ `father` $\rightarrow$ `son` | Demonstrates cascading property and behavior inheritance through three ancestral generations. |
 | [`multiple.cpp`](multiple.cpp) | Multiple Inheritance | `device`, `phone` $\rightarrow$ `smartphone` | Derives `smartphone` from multiple distinct parent classes (`phone` and `device`). |
+| [`DiamondProb.cpp`](DiamondProb.cpp) | Diamond Problem | `A` $\rightarrow$ `B`, `C` $\rightarrow$ `D` | Demonstrates the structural diamond pattern with multiple paths leading to base class method ambiguity and resolution. |
+| [`DiamondProb1.cpp`](DiamondProb1.cpp) | Virtual Base Classes | `Student` $\rightarrow$ `virtual Test`, `virtual Sports` $\rightarrow$ `Result` | Solves diamond problem ambiguity using `virtual public Student` to ensure a single instance of `Student` in `Result`. |
 
 ---
 
-### 9. Real-World Applications & Interactive CLI Tools (1 program)
+### 9. Exception Handling & Robust Error Management (4 programs)
+
+Error management patterns utilizing `try`, `catch`, and `throw`, standard exception classes from `<stdexcept>`, and domain-specific custom exception classes.
+
+| File | Topic | Description |
+| :--- | :--- | :--- |
+| [`handling.cpp`](handling.cpp) | Standard Exception Handling (`<stdexcept>`) | Validates numerical inputs ($a > 0$ and $b > 0$) using standard `std::runtime_error` throwing and structured `try-catch` blocks. |
+| [`ATM_Exception.cpp`](ATM_Exception.cpp) | Custom Exception Class | Implements user-defined `InvalidPinException` to validate ATM credentials, catching invalid inputs outside the 4-digit PIN range. |
+| [`Bank_exception.cpp`](Bank_exception.cpp) | Multi-Catch Exception Handling | Simulates an ATM banking workflow handling multiple custom exceptions: `InvalidPinException` (credential failure) and `InsufficientBalanceException` (minimum ₹1000 balance breach). |
+| [`invalid_marks.cpp`](invalid_marks.cpp) | Range Validation Exception | Employs custom `InvalidMarksException` ensuring input examination scores strictly satisfy valid grade boundary criteria ($0 \le \text{marks} \le 100$). |
+
+---
+
+### 10. Templates & Generic Programming (3 programs)
+
+Generic programming in C++ utilizing class templates (`template <typename T>`) for reusable, type-independent logic.
+
+| File | Template Type | Description |
+| :--- | :--- | :--- |
+| [`templete.cpp`](templete.cpp) | Generic Template Class | Demonstrates class template `add<T>` parameterized across `int`, `float`, and `double` for flexible arithmetic operations. |
+| [`classTemplete.cpp`](classTemplete.cpp) | Geometric Class Template | Implements generic `rectangle<T>` parameterized model with constructor initialization and `getArea()` computation. |
+| [`addsubClassTemplete.cpp`](addsubClassTemplete.cpp) | Multi-Method Template Calculator | Implements generic `calculator<T>` class providing type-safe addition and subtraction across primitive numeric types. |
+
+---
+
+### 11. Real-World Applications & Interactive CLI Tools (1 program)
 
 | File | Project Title | Description |
 | :--- | :--- | :--- |
@@ -184,7 +218,7 @@ Code reuse, access propagation, and hierarchical domain modeling across base and
 
 ---
 
-### 10. Experimental & Practice Stubs (4 programs)
+### 12. Experimental & Practice Stubs (4 programs)
 
 Work-in-progress and draft exploration files for upcoming data structure and inheritance modules.
 
@@ -224,8 +258,18 @@ mindmap
     Polymorphism & Inheritance
       Function Overloading
       Operator Overloading
-      Virtual Functions
+      Virtual Functions & override
       Single / Multilevel / Multiple
+      Virtual Base Classes (Diamond)
+    Exception Handling
+      Custom Exception Classes
+      try-catch & throw
+      std::runtime_error
+      Multi-catch guards
+    Templates & Generics
+      Class Templates
+      Generic Arithmetic
+      Type Parametrization
 ```
 
 ---
@@ -257,6 +301,14 @@ g++ -std=c++17 binary.cpp -o binary
 # Example 3: Compile Operator Overloading Demo
 g++ -std=c++17 lift_overloading.cpp -o lift_overloading
 ./lift_overloading
+
+# Example 4: Compile Custom Exception Handling Program
+g++ -std=c++17 Bank_exception.cpp -o Bank_exception
+./Bank_exception
+
+# Example 5: Compile Class Template Calculator
+g++ -std=c++17 addsubClassTemplete.cpp -o addsubClassTemplete
+./addsubClassTemplete
 ```
 
 ### Batch Compilation Check (Optional)

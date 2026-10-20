@@ -7,7 +7,7 @@ class device{
         cout<<"Device name: "<<name<<endl;
     }
 };
-class phone:{
+class phone {
     public:
     string model;
     void printModel(){
