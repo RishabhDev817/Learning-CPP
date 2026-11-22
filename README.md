@@ -1,11 +1,11 @@
 # 🚀 Learning C++: From Fundamentals to Advanced OOP & DSA
 
 [![Language](https://img.shields.io/badge/Language-C%2B%2B17%2F20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Programs](https://img.shields.io/badge/Programs%20Analyzed-79-success?style=for-the-badge)](.)
+[![Programs](https://img.shields.io/badge/Programs%20Analyzed-87-success?style=for-the-badge)](.)
 [![Topics](https://img.shields.io/badge/Topics-DSA%20%7C%20OOP%20%7C%20Templates%20%7C%20Exceptions-orange?style=for-the-badge)](.)
 [![Status](https://img.shields.io/badge/Status-Active%20Practice-blue?style=for-the-badge)](.)
 
-Welcome to **Learning-CPP**! This repository is a structured collection of **79 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, virtual inheritance, exception handling, generic programming with templates, and real-world console applications.
+Welcome to **Learning-CPP**! This repository is a structured collection of **87 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, virtual inheritance, exception handling, generic programming with templates, file handling, and real-world console applications.
 
 ---
 
@@ -13,18 +13,19 @@ Welcome to **Learning-CPP**! This repository is a structured collection of **79 
 
 - [Overview](#-overview)
 - [Comprehensive Program Catalog](#-comprehensive-program-catalog)
-  - [1. Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-15-programs)
+  - [1. Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-16-programs)
   - [2. Loops, Patterns & Mathematical Algorithms](#2-loops-patterns--mathematical-algorithms-9-programs)
-  - [3. Functions, References & Pointers](#3-functions-references--pointers-5-programs)
-  - [4. Arrays & Searching Algorithms](#4-arrays--searching-algorithms-8-programs)
+  - [3. Functions, References & Pointers](#3-functions-references--pointers-7-programs)
+  - [4. Arrays & Searching Algorithms](#4-arrays--searching-algorithms-10-programs)
   - [5. Object-Oriented Programming (Classes & Encapsulation)](#5-object-oriented-programming-classes--encapsulation-10-programs)
   - [6. Object Lifecycle (Constructors, Destructor & this Pointer)](#6-object-lifecycle-constructors-destructor--this-pointer-4-programs)
-  - [7. Polymorphism, Overloading & Friend Functions](#7-polymorphism-overloading--friend-functions-11-programs)
+  - [7. Polymorphism, Overloading & Friend Functions](#7-polymorphism-overloading--friend-functions-13-programs)
   - [8. Inheritance Hierarchies & Diamond Problem](#8-inheritance-hierarchies--diamond-problem-5-programs)
   - [9. Exception Handling & Robust Error Management](#9-exception-handling--robust-error-management-4-programs)
   - [10. Templates & Generic Programming](#10-templates--generic-programming-3-programs)
-  - [11. Real-World Applications & Interactive CLI Tools](#11-real-world-applications--interactive-cli-tools-1-program)
-  - [12. Experimental & Practice Stubs](#12-experimental--practice-stubs-4-programs)
+  - [11. File I/O & Stream Handling](#11-file-io--stream-handling-1-program)
+  - [12. Real-World Applications & Interactive CLI Tools](#12-real-world-applications--interactive-cli-tools-1-program)
+  - [13. Experimental & Practice Stubs](#13-experimental--practice-stubs-4-programs)
 - [Key C++ Concepts Mastered](#-key-c-concepts-mastered)
 - [How to Build & Run](#-how-to-build--run)
 
@@ -35,18 +36,19 @@ Welcome to **Learning-CPP**! This repository is a structured collection of **79 
 Every program in this repository addresses a specific concept or algorithmic challenge:
 - **Foundational Control Flow**: Decision-making structures (`if-else`, ternary, switch-case), character validation, and nested conditions.
 - **Mathematical Computation & Recursion**: Factorials, Fibonacci sequences, prime number generators, Armstrong numbers, and palindrome checks.
-- **Memory Mechanics**: Memory addresses, pointer arithmetic, pass-by-value vs. pass-by-reference semantics, and function pointers.
-- **Data Structures**: Array transformations, dynamic bounds, linear search, and binary search $O(\log n)$.
-- **Object-Oriented Architecture**: Data encapsulation, constructor overloading, destructor cleanup, unary & binary operator overloading (`+`, `--`, `++`, `<`), friend functions, and dynamic polymorphism with `virtual` methods and `override`.
+- **Memory Mechanics**: Memory addresses, pointer arithmetic, pass-by-value vs. pass-by-reference semantics (`cbv` vs `cbr`), and function pointers.
+- **Data Structures**: Array transformations, dynamic bounds, 2D matrices, linear search, and binary search $O(\log n)$.
+- **Object-Oriented Architecture**: Data encapsulation, constructor overloading, destructor cleanup, unary & binary operator overloading (`+`, `--`, `++`, `<`), friend functions, abstract base classes, and dynamic polymorphism with `virtual` methods and `override`.
 - **Advanced Inheritance Hierarchies**: Single, multilevel, and multiple inheritance patterns alongside virtual base classes resolving the classic diamond problem ambiguity.
 - **Exception Handling & Defensive Programming**: Robust error management using `try-catch`, standard library exceptions (`<stdexcept>`), and custom user-defined exception classes with error messages.
 - **Generic Programming & Templates**: Type-agnostic class templates (`template <typename T>`) enabling reusable implementations for arithmetic engines and geometric data models across `int`, `float`, and `double`.
+- **File Stream Persistence**: File I/O streaming with `<fstream>` (`ofstream`) for persistent record storage.
 
 ---
 
 ## 📂 Comprehensive Program Catalog
 
-### 1. Core Fundamentals & Conditional Logic (15 programs)
+### 1. Core Fundamentals & Conditional Logic (16 programs)
 
 Programs demonstrating input/output streams (`cin`/`cout`), relational and logical operators, branching statements, and multi-way decision switches.
 
@@ -65,6 +67,7 @@ Programs demonstrating input/output streams (`cin`/`cout`), relational and logic
 | [`upperandlower.cpp`](upperandlower.cpp) | ASCII & Character Categorization | Identifies whether an input character is uppercase (`'A'-'Z'`) or lowercase (`'a'-'z'`). |
 | [`VowelConsonant.cpp`](VowelConsonant.cpp) | Character Selection | Evaluates if an alphabet character is a vowel (`a, e, i, o, u`) or a consonant. |
 | [`calc.cpp`](calc.cpp) | Menu-driven Arithmetic | Interactive command-line calculator utilizing `switch-case` for operations (`+`, `-`, `*`, `/`). |
+| [`menudriven.cpp`](menudriven.cpp) | Menu-driven Arithmetic & Input Validation | Implements a console menu for basic arithmetic operations (+, -, *, /) with division-by-zero protection. |
 | [`week.cpp`](week.cpp) | Discrete State Mapping | Maps day indices (`1`–`7`) to their corresponding weekday strings using `switch-case`. |
 | [`MonthName.cpp`](MonthName.cpp) | Calendar Logic & Validation | Maps integers (`1`–`12`) to month names and displays the exact count of days (including leap year checks for February). |
 
@@ -88,7 +91,7 @@ Programs utilizing iteration constructs (`for`, `while`, `do-while`), nested loo
 
 ---
 
-### 3. Functions, References & Pointers (5 programs)
+### 3. Functions, References & Pointers (7 programs)
 
 Programs exploring parameter passing conventions, low-level memory inspection, dereferencing, and runtime dynamic dispatch through function pointers.
 
@@ -96,20 +99,24 @@ Programs exploring parameter passing conventions, low-level memory inspection, d
 | :--- | :--- | :--- |
 | [`functioncalculator.cpp`](functioncalculator.cpp) | Modular Functional Design | Disaggregates arithmetic logic into standalone functions (`add`, `subtract`, `multiply`, `divide`). |
 | [`swap.cpp`](swap.cpp) | Parameter Passing Semantics | Contrasts pass-by-value vs pass-by-reference (`&a, &b`) and illustrates memory swapping techniques. |
+| [`cbv.cpp`](cbv.cpp) | Call by Value | Demonstrates value passing semantics where mutations to formal parameters do not affect caller arguments. |
+| [`cbr.cpp`](cbr.cpp) | Call by Reference | Demonstrates reference passing semantics (`&x`) enabling direct in-place mutation of caller arguments. |
 | [`double.cpp`](double.cpp) | Reference Side-Effects | Demonstrates in-place mutation of caller variables using C++ reference parameters. |
 | [`pointer.cpp`](pointer.cpp) | Pointer Fundamentals | Inspects memory layout using the address-of operator (`&`) and value modification via dereferencing (`*`). |
 | [`pointerfunction.cpp`](pointerfunction.cpp) | Function Pointers | Dispatches arithmetic operations dynamically at runtime using function pointer signatures `int (*operation)(int, int)`. |
 
 ---
 
-### 4. Arrays & Searching Algorithms (8 programs)
+### 4. Arrays & Searching Algorithms (10 programs)
 
-Linear data structures, indexed buffer manipulation, pointer arithmetic, and foundational searching algorithms.
+Linear data structures, indexed buffer manipulation, 2D matrix arithmetic, pointer arithmetic, and foundational searching algorithms.
 
 | File | Concept | Description |
 | :--- | :--- | :--- |
 | [`array.cpp`](array.cpp) | Array Allocation & Traversal | Demonstrates static contiguous memory allocation, user population, and index-based iteration. |
+| [`array2.cpp`](array2.cpp) | Array Metrics & Aggregations | Computes statistical metrics across dynamic array inputs: sum, average, maximum, and minimum. |
 | [`arraypointer.cpp`](arraypointer.cpp) | Pointer Arithmetic with Arrays | Accesses and steps through contiguous array elements using pointer increments (`*(ptr + i)`). |
+| [`matrix.cpp`](matrix.cpp) | 2D Arrays & Matrix Addition | Performs 2D grid population and matrix addition $C = A + B$ on row/column matrices. |
 | [`sumarray.cpp`](sumarray.cpp) | Array Aggregation | Accumulates the total sum of elements across a statically defined numeric array. |
 | [`sumofarray.cpp`](sumofarray.cpp) | Modular Array Processing | Separates array logic into decoupled functions: `insert()`, `display()`, and `sum()`. |
 | [`smallestlargestarray.cpp`](smallestlargestarray.cpp) | Array Min/Max Discovery | Implements $O(n)$ scanning passes to locate both the minimum and maximum elements in an array. |
@@ -151,9 +158,9 @@ Covers object construction, initialization lists, the `this` pointer for self-re
 
 ---
 
-### 7. Polymorphism, Overloading & Friend Functions (11 programs)
+### 7. Polymorphism, Overloading & Friend Functions (13 programs)
 
-Compile-time (static) polymorphism via function and operator overloading, private data access via `friend` functions, and runtime (dynamic) polymorphism with `virtual` functions.
+Compile-time (static) polymorphism via function and operator overloading, private data access via `friend` functions, runtime (dynamic) polymorphism with `virtual` functions, method overriding, and abstract base classes with pure virtual interfaces.
 
 | File | Overloading Type | Description |
 | :--- | :--- | :--- |
@@ -166,8 +173,10 @@ Compile-time (static) polymorphism via function and operator overloading, privat
 | [`complex.cpp`](complex.cpp) | Binary Operator (`+`) | Implements mathematical complex number addition ($a + bi$) by overloading `operator+`. |
 | [`complex1.cpp`](complex1.cpp) | Binary Operator (`+`) | Complex number addition using `const &` parameters and returning a new stack-allocated `Complex` instance. |
 | [`friend_function.cpp`](friend_function.cpp) | Friend Function | Uses a `friend void show(student obj)` function to access private members (`name`, `roll`, `marks`) from outside class scope. |
+| [`funOverriding.cpp`](funOverriding.cpp) | Method Overriding | Demonstrates derived class method overriding (`Dog::sound()` overriding `Animal::sound()`). |
 | [`runtime_polymorphism.cpp`](runtime_polymorphism.cpp) | Virtual Functions | Demonstrates runtime dynamic dispatch: calls derived class overrides via base class pointer (`base *b = &derivedObj`). |
 | [`VirtualFuns.cpp`](VirtualFuns.cpp) | Dynamic Polymorphism & `override` | Polymorphic dispatch using an `Animal*` pointer executing overridden `sound()` methods in derived `Dog` and `Cat` classes. |
+| [`AbstractClass.cpp`](AbstractClass.cpp) | Pure Virtual Functions & Abstract Classes | Models an abstract `Shape` interface with pure virtual `area() = 0` implemented polymorphically by `Rectangle` and `Circle`. |
 
 ---
 
@@ -210,7 +219,17 @@ Generic programming in C++ utilizing class templates (`template <typename T>`) f
 
 ---
 
-### 11. Real-World Applications & Interactive CLI Tools (1 program)
+### 11. File I/O & Stream Handling (1 program)
+
+Programs exploring file streams (`<fstream>`), file output operations, and persistent data storage.
+
+| File | Operation | Description |
+| :--- | :--- | :--- |
+| [`stdfile.cpp`](stdfile.cpp) | File Output Stream (`ofstream`) | Captures student details from standard input and streams formatted records into a persistent file (`student.txt`). |
+
+---
+
+### 12. Real-World Applications & Interactive CLI Tools (1 program)
 
 | File | Project Title | Description |
 | :--- | :--- | :--- |
@@ -218,7 +237,7 @@ Generic programming in C++ utilizing class templates (`template <typename T>`) f
 
 ---
 
-### 12. Experimental & Practice Stubs (4 programs)
+### 13. Experimental & Practice Stubs (4 programs)
 
 Work-in-progress and draft exploration files for upcoming data structure and inheritance modules.
 
@@ -248,6 +267,7 @@ mindmap
       Function Pointers
     Data Structures
       Contiguous Arrays
+      2D Matrices
       Linear Search
       Binary Search
     Object-Oriented Programming
@@ -255,9 +275,11 @@ mindmap
       Constructors & Destructors
       Friend Functions
       this Pointer
+      Abstract Classes & Interfaces
     Polymorphism & Inheritance
       Function Overloading
       Operator Overloading
+      Method Overriding
       Virtual Functions & override
       Single / Multilevel / Multiple
       Virtual Base Classes (Diamond)
@@ -270,6 +292,9 @@ mindmap
       Class Templates
       Generic Arithmetic
       Type Parametrization
+    File Streams
+      ofstream file creation
+      Formatted record output
 ```
 
 ---
@@ -309,6 +334,10 @@ g++ -std=c++17 Bank_exception.cpp -o Bank_exception
 # Example 5: Compile Class Template Calculator
 g++ -std=c++17 addsubClassTemplete.cpp -o addsubClassTemplete
 ./addsubClassTemplete
+
+# Example 6: Compile Abstract Class Demo
+g++ -std=c++17 AbstractClass.cpp -o AbstractClass
+./AbstractClass
 ```
 
 ### Batch Compilation Check (Optional)
