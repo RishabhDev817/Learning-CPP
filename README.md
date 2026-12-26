@@ -13,6 +13,7 @@ Welcome to **Learning-CPP**! This repository is a structured collection of **87 
 
 - [Overview](#-overview)
 - [Quick Summary](#-quick-summary)
+- [Learning Path](#-learning-path)
 - [Iterative Learning & Multiple Attempts](#-iterative-learning--multiple-attempts)
 - [Comprehensive Program Catalog](#-comprehensive-program-catalog)
   - [1. Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-16-programs)
@@ -52,10 +53,44 @@ Every program in this repository addresses a specific concept or algorithmic cha
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total C++ Programs** | **87** | 83 functional programs + 4 practice stubs |
+| **Total C++ Programs** | **87** | 83 active programs + 4 practice stubs |
 | **Topic Categories** | **13** | Fundamentals, DSA, OOP, Polymorphism, Templates, Exceptions, File I/O |
 | **Multi-Attempt Topics** | **11** | Iterative progressions refining design, modularity, and safety |
 | **Target Standard** | **C++17 / C++20** | Compiled and tested with `g++` / `clang++` |
+
+<details>
+<summary><b>📋 Category Breakdown (All 87 Programs)</b></summary>
+
+| # | Category | Programs | Level |
+| :-: | :--- | :---: | :--- |
+| 1 | [Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-16-programs) | 16 | Beginner |
+| 2 | [Loops, Patterns & Mathematical Algorithms](#2-loops-patterns--mathematical-algorithms-9-programs) | 9 | Beginner |
+| 3 | [Functions, References & Pointers](#3-functions-references--pointers-7-programs) | 7 | Beginner–Intermediate |
+| 4 | [Arrays & Searching Algorithms](#4-arrays--searching-algorithms-10-programs) | 10 | Intermediate |
+| 5 | [Object-Oriented Programming (Classes & Encapsulation)](#5-object-oriented-programming-classes--encapsulation-10-programs) | 10 | Intermediate |
+| 6 | [Object Lifecycle (Constructors, Destructor & this Pointer)](#6-object-lifecycle-constructors-destructor--this-pointer-4-programs) | 4 | Intermediate |
+| 7 | [Polymorphism, Overloading & Friend Functions](#7-polymorphism-overloading--friend-functions-13-programs) | 13 | Intermediate–Advanced |
+| 8 | [Inheritance Hierarchies & Diamond Problem](#8-inheritance-hierarchies--diamond-problem-5-programs) | 5 | Advanced |
+| 9 | [Exception Handling & Robust Error Management](#9-exception-handling--robust-error-management-4-programs) | 4 | Advanced |
+| 10 | [Templates & Generic Programming](#10-templates--generic-programming-3-programs) | 3 | Advanced |
+| 11 | [File I/O & Stream Handling](#11-file-io--stream-handling-1-program) | 1 | Intermediate |
+| 12 | [Real-World Applications & Interactive CLI Tools](#12-real-world-applications--interactive-cli-tools-1-program) | 1 | Applied |
+| 13 | [Experimental & Practice Stubs](#13-experimental--practice-stubs-4-programs) | 4 | Scratchpad |
+
+</details>
+
+---
+
+## 🗺️ Learning Path
+
+```mermaid
+flowchart LR
+  A["1-2. Syntax, Loops & Math"] --> B["3-4. Functions, Pointers & Arrays"]
+  B --> C["5-6. Classes, Encapsulation & Lifecycle"]
+  C --> D["7-8. Polymorphism & Virtual Inheritance"]
+  D --> E["9-11. Exceptions, Templates & File I/O"]
+  E --> F["12. Applied CLI (tracker.cpp)"]
+```
 
 ---
 
