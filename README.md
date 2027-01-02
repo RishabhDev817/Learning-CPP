@@ -1,11 +1,11 @@
 # 🚀 Learning C++: From Fundamentals to Advanced OOP & DSA
 
 [![Language](https://img.shields.io/badge/Language-C%2B%2B17%2F20-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![Programs](https://img.shields.io/badge/Programs%20Analyzed-91-success?style=for-the-badge)](.)
+[![Programs](https://img.shields.io/badge/Programs%20Analyzed-92-success?style=for-the-badge)](.)
 [![Topics](https://img.shields.io/badge/Topics-DSA%20%7C%20OOP%20%7C%20Templates%20%7C%20Exceptions-orange?style=for-the-badge)](.)
 [![Status](https://img.shields.io/badge/Status-Active%20Practice-blue?style=for-the-badge)](.)
 
-Welcome to **Learning-CPP**! This repository is a structured collection of **91 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, virtual inheritance, exception handling, generic programming with templates, file handling, and real-world console applications.
+Welcome to **Learning-CPP**! This repository is a structured collection of **92 C++ programs** tracking a hands-on progression through modern C++, starting from basic syntax and algorithmic control structures to advanced Object-Oriented Programming (OOP), memory management with pointers, operator overloading, virtual inheritance, exception handling, generic programming with templates, file handling, and real-world console applications.
 
 ---
 
@@ -16,7 +16,7 @@ Welcome to **Learning-CPP**! This repository is a structured collection of **91 
 - [Learning Path](#-learning-path)
 - [Iterative Learning & Multiple Attempts](#-iterative-learning--multiple-attempts)
 - [Comprehensive Program Catalog](#-comprehensive-program-catalog)
-  - [1. Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-16-programs)
+  - [1. Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-17-programs)
   - [2. Loops, Patterns & Mathematical Algorithms](#2-loops-patterns--mathematical-algorithms-13-programs)
   - [3. Functions, References & Pointers](#3-functions-references--pointers-7-programs)
   - [4. Arrays & Searching Algorithms](#4-arrays--searching-algorithms-10-programs)
@@ -53,17 +53,17 @@ Every program in this repository addresses a specific concept or algorithmic cha
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total C++ Programs** | **91** | 87 active programs + 4 practice stubs |
+| **Total C++ Programs** | **92** | 88 active programs + 4 practice stubs |
 | **Topic Categories** | **13** | Fundamentals, DSA, OOP, Polymorphism, Templates, Exceptions, File I/O |
 | **Multi-Attempt Topics** | **11** | Iterative progressions refining design, modularity, and safety |
 | **Target Standard** | **C++17 / C++20** | Compiled and tested with `g++` / `clang++` |
 
 <details>
-<summary><b>📋 Category Breakdown (All 91 Programs)</b></summary>
+<summary><b>📋 Category Breakdown (All 92 Programs)</b></summary>
 
 | # | Category | Programs | Level |
 | :-: | :--- | :---: | :--- |
-| 1 | [Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-16-programs) | 16 | Beginner |
+| 1 | [Core Fundamentals & Conditional Logic](#1-core-fundamentals--conditional-logic-17-programs) | 17 | Beginner |
 | 2 | [Loops, Patterns & Mathematical Algorithms](#2-loops-patterns--mathematical-algorithms-13-programs) | 13 | Beginner |
 | 3 | [Functions, References & Pointers](#3-functions-references--pointers-7-programs) | 7 | Beginner–Intermediate |
 | 4 | [Arrays & Searching Algorithms](#4-arrays--searching-algorithms-10-programs) | 10 | Intermediate |
@@ -119,7 +119,7 @@ Learning C++ rarely happens in a single pass. Several topics in this repository 
 
 ## 📂 Comprehensive Program Catalog
 
-### 1. Core Fundamentals & Conditional Logic (16 programs)
+### 1. Core Fundamentals & Conditional Logic (17 programs)
 
 Programs demonstrating input/output streams (`cin`/`cout`), relational and logical operators, branching statements, and multi-way decision switches.
 
@@ -141,6 +141,7 @@ Programs demonstrating input/output streams (`cin`/`cout`), relational and logic
 | [`menudriven.cpp`](menudriven.cpp) | Menu-driven Arithmetic & Input Validation | Implements a console menu for basic arithmetic operations (+, -, *, /) with division-by-zero protection. |
 | [`week.cpp`](week.cpp) | Discrete State Mapping | Maps day indices (`1`–`7`) to their corresponding weekday strings using `switch-case`. |
 | [`MonthName.cpp`](MonthName.cpp) | Calendar Logic & Validation | Maps integers (`1`–`12`) to month names and displays the exact count of days (including leap year checks for February). |
+| [`triangle_type.cpp`](triangle_type.cpp) | Compound Conditionals (`if-else if-else`) | Validates triangle inequality and classifies triangles as Equilateral, Isosceles, or Scalene. |
 
 ---
 
